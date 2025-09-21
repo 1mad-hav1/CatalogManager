@@ -1,0 +1,148 @@
+2025-09-20 23:17:50 [main] ERROR com.litmus7.catalogmanager.util.DatabaseUtil:37 - Database Configuration file db.properties was not found. Error code: FL-100
+2025-09-20 23:17:50 [main] ERROR com.litmus7.catalogmanager.util.DatabaseUtil:47 - Database configuration values are missing in file db.properties. Error code: CONF-100
+2025-09-20 23:18:21 [main] ERROR com.litmus7.catalogmanager.util.DatabaseUtil:37 - Database Configuration file resources/db.properties was not found. Error code: FL-100
+2025-09-20 23:18:21 [main] ERROR com.litmus7.catalogmanager.util.DatabaseUtil:47 - Database configuration values are missing in file resources/db.properties. Error code: CONF-100
+2025-09-20 23:18:59 [main] ERROR com.litmus7.catalogmanager.util.DatabaseUtil:36 - Database Configuration file resources/db.properties was not found. Error code: FL-100
+2025-09-20 23:18:59 [main] ERROR com.litmus7.catalogmanager.util.DatabaseUtil:46 - Database configuration values are missing in file resources/db.properties. Error code: CONF-100
+2025-09-20 23:19:10 [main] ERROR com.litmus7.catalogmanager.util.DatabaseUtil:36 - Database Configuration file db.properties was not found. Error code: FL-100
+2025-09-20 23:19:10 [main] ERROR com.litmus7.catalogmanager.util.DatabaseUtil:46 - Database configuration values are missing in file db.properties. Error code: CONF-100
+2025-09-20 23:21:40 [main] ERROR com.litmus7.catalogmanager.util.DatabaseUtil:58 - Failed to establish database connection. Error code: SQL-100
+java.sql.SQLSyntaxErrorException: Unknown database 'catalogmanagerdb'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:112)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:839)
+	at com.mysql.cj.jdbc.ConnectionImpl.<init>(ConnectionImpl.java:415)
+	at com.mysql.cj.jdbc.ConnectionImpl.getInstance(ConnectionImpl.java:237)
+	at com.mysql.cj.jdbc.NonRegisteringDriver.connect(NonRegisteringDriver.java:180)
+	at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:683)
+	at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:230)
+	at com.litmus7.catalogmanager.util.DatabaseUtil.getConnection(DatabaseUtil.java:56)
+	at com.litmus7.catalogmanager.service.CatalogManagerService.getCatalogById(CatalogManagerService.java:24)
+	at com.litmus7.catalogmanager.controller.CatalogManagerController.getCatalogById(CatalogManagerController.java:29)
+	at com.litmus7.catalogmanager.app.CatalogManagerApp.main(CatalogManagerApp.java:10)
+2025-09-20 23:22:09 [main] INFO  com.litmus7.catalogmanager.service.CatalogManagerService:27 - No catalog with specified id 1 found
+2025-09-20 23:29:04 [main] INFO  com.litmus7.catalogmanager.service.CatalogManagerService:30 - Successfully fetched employee with id: 1
+2025-09-20 23:29:04 [main] INFO  com.litmus7.catalogmanager.controller.CatalogManagerController:32 - Catalog with id 1 fetched successfully.
+2025-09-20 23:29:30 [main] INFO  com.litmus7.catalogmanager.service.CatalogManagerService:30 - Successfully fetched employee with id: 1
+2025-09-20 23:29:30 [main] INFO  com.litmus7.catalogmanager.controller.CatalogManagerController:32 - Catalog with id 1 fetched successfully.
+2025-09-21 02:33:36 [main] ERROR com.litmus7.catalogmanager.dao.CatalogManagerDao:66 - Unknown column 'c.category_id' in 'field list'. Error Code: SQL-100
+java.sql.SQLSyntaxErrorException: Unknown column 'c.category_id' in 'field list'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:112)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeQuery(ClientPreparedStatement.java:1056)
+	at com.litmus7.catalogmanager.dao.CatalogManagerDao.getCatalogRootCategories(CatalogManagerDao.java:54)
+	at com.litmus7.catalogmanager.service.CatalogManagerService.getCatalogRootCategories(CatalogManagerService.java:52)
+	at com.litmus7.catalogmanager.controller.CatalogManagerController.getCatalogRootCategories(CatalogManagerController.java:61)
+	at com.litmus7.catalogmanager.app.CatalogManagerApp.main(CatalogManagerApp.java:20)
+2025-09-21 02:34:24 [main] ERROR com.litmus7.catalogmanager.dao.CatalogManagerDao:66 - Unknown column 'crm.catelog_id' in 'on clause'. Error Code: SQL-100
+java.sql.SQLSyntaxErrorException: Unknown column 'crm.catelog_id' in 'on clause'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:112)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeQuery(ClientPreparedStatement.java:1056)
+	at com.litmus7.catalogmanager.dao.CatalogManagerDao.getCatalogRootCategories(CatalogManagerDao.java:54)
+	at com.litmus7.catalogmanager.service.CatalogManagerService.getCatalogRootCategories(CatalogManagerService.java:52)
+	at com.litmus7.catalogmanager.controller.CatalogManagerController.getCatalogRootCategories(CatalogManagerController.java:61)
+	at com.litmus7.catalogmanager.app.CatalogManagerApp.main(CatalogManagerApp.java:20)
+2025-09-21 02:34:48 [main] INFO  com.litmus7.catalogmanager.service.CatalogManagerService:57 - Successfully fetched employee with id: 1
+2025-09-21 02:34:48 [main] INFO  com.litmus7.catalogmanager.controller.CatalogManagerController:64 - Root categories of catalog with id 1 fetched successfully.
+2025-09-21 02:38:03 [main] ERROR com.litmus7.catalogmanager.dao.CatalogManagerDao:68 - Column 'priotity' not found.. Error Code: SQL-100
+java.sql.SQLSyntaxErrorException: Column 'priotity' not found.
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:112)
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:89)
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:81)
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:55)
+	at com.mysql.cj.jdbc.result.ResultSetImpl.findColumn(ResultSetImpl.java:604)
+	at com.mysql.cj.jdbc.result.ResultSetImpl.getInt(ResultSetImpl.java:877)
+	at com.litmus7.catalogmanager.dao.CatalogManagerDao.getCatalogRootCategories(CatalogManagerDao.java:61)
+	at com.litmus7.catalogmanager.service.CatalogManagerService.getCatalogRootCategories(CatalogManagerService.java:52)
+	at com.litmus7.catalogmanager.controller.CatalogManagerController.getCatalogRootCategories(CatalogManagerController.java:61)
+	at com.litmus7.catalogmanager.app.CatalogManagerApp.main(CatalogManagerApp.java:20)
+2025-09-21 02:38:32 [main] INFO  com.litmus7.catalogmanager.service.CatalogManagerService:57 - Successfully fetched employee with id: 1
+2025-09-21 02:38:32 [main] INFO  com.litmus7.catalogmanager.controller.CatalogManagerController:64 - Root categories of catalog with id 1 fetched successfully.
+2025-09-21 02:39:51 [main] INFO  com.litmus7.catalogmanager.service.CatalogManagerService:57 - Successfully fetched employee with id: 1
+2025-09-21 02:39:51 [main] INFO  com.litmus7.catalogmanager.controller.CatalogManagerController:64 - Root categories of catalog with id 1 fetched successfully.
+2025-09-21 02:43:14 [main] INFO  com.litmus7.catalogmanager.service.CatalogManagerService:57 - Successfully fetched employee with id: 1
+2025-09-21 02:43:14 [main] INFO  com.litmus7.catalogmanager.controller.CatalogManagerController:66 - Root categories of catalog with id 1 fetched successfully.
+2025-09-21 02:43:31 [main] INFO  com.litmus7.catalogmanager.service.CatalogManagerService:54 - No root categories for catalog with specified id 3 found
+2025-09-21 02:43:35 [main] INFO  com.litmus7.catalogmanager.service.CatalogManagerService:57 - Successfully fetched employee with id: 2
+2025-09-21 02:43:35 [main] INFO  com.litmus7.catalogmanager.controller.CatalogManagerController:66 - Root categories of catalog with id 2 fetched successfully.
+2025-09-21 12:24:12 [main] INFO  com.litmus7.catalogmanager.service.CatalogManagerService:57 - Successfully fetched root categories for catalog with id: 2
+2025-09-21 12:24:12 [main] INFO  com.litmus7.catalogmanager.controller.CatalogManagerController:66 - Root categories of catalog with id 2 fetched successfully.
+2025-09-21 12:25:45 [main] INFO  com.litmus7.catalogmanager.service.CatalogManagerService:57 - Successfully fetched root categories for catalog with id: 1
+2025-09-21 12:25:45 [main] INFO  com.litmus7.catalogmanager.controller.CatalogManagerController:66 - Root categories of catalog with id 1 fetched successfully.
+2025-09-21 12:52:15 [main] INFO  com.litmus7.catalogmanager.service.CatalogManagerService:82 - No subcategories for category with id 2 in catalog with id 2 found
+2025-09-21 12:52:32 [main] INFO  com.litmus7.catalogmanager.service.CatalogManagerService:82 - No subcategories for category with id 2 in catalog with id 3 found
+2025-09-21 12:52:44 [main] INFO  com.litmus7.catalogmanager.service.CatalogManagerService:74 - No catalog with specified id 6 found
+2025-09-21 12:52:52 [main] INFO  com.litmus7.catalogmanager.service.CatalogManagerService:82 - No subcategories for category with id 2 in catalog with id 1 found
+2025-09-21 13:19:31 [main] INFO  com.litmus7.catalogmanager.service.CatalogManagerService:85 - Successfully fetched subcategories for category with id: 2 in catalog with id 1
+2025-09-21 13:19:31 [main] INFO  com.litmus7.catalogmanager.controller.CatalogManagerController:99 - Sub categories of category with id 2 in catalog with id 1 fetched successfully.
+2025-09-21 13:19:52 [main] INFO  com.litmus7.catalogmanager.service.CatalogManagerService:85 - Successfully fetched subcategories for category with id: 4 in catalog with id 1
+2025-09-21 13:19:52 [main] INFO  com.litmus7.catalogmanager.controller.CatalogManagerController:99 - Sub categories of category with id 4 in catalog with id 1 fetched successfully.
+2025-09-21 13:20:05 [main] INFO  com.litmus7.catalogmanager.service.CatalogManagerService:85 - Successfully fetched subcategories for category with id: 5 in catalog with id 1
+2025-09-21 13:20:05 [main] INFO  com.litmus7.catalogmanager.controller.CatalogManagerController:99 - Sub categories of category with id 5 in catalog with id 1 fetched successfully.
+2025-09-21 13:20:20 [main] INFO  com.litmus7.catalogmanager.service.CatalogManagerService:82 - No subcategories for category with id 8 in catalog with id 1 found
+2025-09-21 13:20:29 [main] INFO  com.litmus7.catalogmanager.service.CatalogManagerService:85 - Successfully fetched subcategories for category with id: 3 in catalog with id 1
+2025-09-21 13:20:29 [main] INFO  com.litmus7.catalogmanager.controller.CatalogManagerController:99 - Sub categories of category with id 3 in catalog with id 1 fetched successfully.
+2025-09-21 14:40:06 [main] ERROR com.litmus7.catalogmanager.dao.CatalogManagerDao:121 - You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'p inner join CategoryProductMapping cpm on p.product_id = cpm.product_id where c' at line 1. Error Code: SQL-100
+java.sql.SQLSyntaxErrorException: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'p inner join CategoryProductMapping cpm on p.product_id = cpm.product_id where c' at line 1
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:112)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeQuery(ClientPreparedStatement.java:1056)
+	at com.litmus7.catalogmanager.dao.CatalogManagerDao.getAllProducts(CatalogManagerDao.java:107)
+	at com.litmus7.catalogmanager.service.CatalogManagerService.getAllProducts(CatalogManagerService.java:109)
+	at com.litmus7.catalogmanager.controller.CatalogManagerController.getAllProducts(CatalogManagerController.java:128)
+	at com.litmus7.catalogmanager.app.CatalogManagerApp.main(CatalogManagerApp.java:37)
+2025-09-21 14:44:31 [main] INFO  com.litmus7.catalogmanager.service.CatalogManagerService:114 - Successfully fetched products for category with id: 3 in catalog with id 1
+2025-09-21 14:44:31 [main] INFO  com.litmus7.catalogmanager.controller.CatalogManagerController:132 - Products in category with id 3 in catalog with id 1 fetched successfully.
+2025-09-21 19:27:57 [main] INFO  com.litmus7.catalogmanager.service.CatalogManagerService:114 - Successfully fetched products for category with id: 3 in catalog with id 1
+2025-09-21 19:27:57 [main] INFO  com.litmus7.catalogmanager.controller.CatalogManagerController:132 - Products in category with id 3 in catalog with id 1 fetched successfully.
+2025-09-21 19:28:14 [main] INFO  com.litmus7.catalogmanager.service.CatalogManagerService:86 - Successfully fetched subcategories for category with id: 3 in catalog with id 1
+2025-09-21 19:28:14 [main] INFO  com.litmus7.catalogmanager.controller.CatalogManagerController:100 - Sub categories of category with id 3 in catalog with id 1 fetched successfully.
+2025-09-21 19:29:36 [main] INFO  com.litmus7.catalogmanager.service.CatalogManagerService:114 - Successfully fetched products for category with id: 3 in catalog with id 1
+2025-09-21 19:29:36 [main] INFO  com.litmus7.catalogmanager.controller.CatalogManagerController:132 - Products in category with id 3 in catalog with id 1 fetched successfully.
+2025-09-21 21:01:30 [main] ERROR com.litmus7.catalogmanager.dao.CatalogManagerDao:151 - Column 'product_id' not found.. Error Code: SQL-100
+java.sql.SQLSyntaxErrorException: Column 'product_id' not found.
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:112)
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:89)
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:81)
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:55)
+	at com.mysql.cj.jdbc.result.ResultSetImpl.findColumn(ResultSetImpl.java:604)
+	at com.mysql.cj.jdbc.result.ResultSetImpl.getInt(ResultSetImpl.java:877)
+	at com.litmus7.catalogmanager.dao.CatalogManagerDao.getProductById(CatalogManagerDao.java:142)
+	at com.litmus7.catalogmanager.service.CatalogManagerService.getAllSkus(CatalogManagerService.java:131)
+	at com.litmus7.catalogmanager.controller.CatalogManagerController.getAllSkus(CatalogManagerController.java:157)
+	at com.litmus7.catalogmanager.app.CatalogManagerApp.main(CatalogManagerApp.java:45)
+2025-09-21 21:03:30 [main] ERROR com.litmus7.catalogmanager.dao.CatalogManagerDao:151 - Column 'product_id' not found.. Error Code: SQL-100
+java.sql.SQLSyntaxErrorException: Column 'product_id' not found.
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:112)
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:89)
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:81)
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:55)
+	at com.mysql.cj.jdbc.result.ResultSetImpl.findColumn(ResultSetImpl.java:604)
+	at com.mysql.cj.jdbc.result.ResultSetImpl.getInt(ResultSetImpl.java:877)
+	at com.litmus7.catalogmanager.dao.CatalogManagerDao.getProductById(CatalogManagerDao.java:142)
+	at com.litmus7.catalogmanager.service.CatalogManagerService.getAllSkus(CatalogManagerService.java:131)
+	at com.litmus7.catalogmanager.controller.CatalogManagerController.getAllSkus(CatalogManagerController.java:157)
+	at com.litmus7.catalogmanager.app.CatalogManagerApp.main(CatalogManagerApp.java:45)
+2025-09-21 21:06:02 [main] INFO  com.litmus7.catalogmanager.service.CatalogManagerService:139 - No skus for product with id 1 found
+2025-09-21 21:38:23 [main] ERROR com.litmus7.catalogmanager.dao.CatalogManagerDao:185 - Column 'sku_id' not found.. Error Code: SQL-100
+java.sql.SQLSyntaxErrorException: Column 'sku_id' not found.
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:112)
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:89)
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:81)
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:55)
+	at com.mysql.cj.jdbc.result.ResultSetImpl.findColumn(ResultSetImpl.java:604)
+	at com.mysql.cj.jdbc.result.ResultSetImpl.getInt(ResultSetImpl.java:877)
+	at com.litmus7.catalogmanager.dao.CatalogManagerDao.getAllSkus(CatalogManagerDao.java:169)
+	at com.litmus7.catalogmanager.service.CatalogManagerService.getAllSkus(CatalogManagerService.java:137)
+	at com.litmus7.catalogmanager.controller.CatalogManagerController.getAllSkus(CatalogManagerController.java:157)
+	at com.litmus7.catalogmanager.app.CatalogManagerApp.main(CatalogManagerApp.java:45)
+2025-09-21 21:42:10 [main] INFO  com.litmus7.catalogmanager.service.CatalogManagerService:142 - Successfully fetched skus for product with id: 1
+2025-09-21 21:42:10 [main] INFO  com.litmus7.catalogmanager.controller.CatalogManagerController:161 - Skus for products with id 1 fetched successfully.
+2025-09-21 21:44:22 [main] INFO  com.litmus7.catalogmanager.service.CatalogManagerService:142 - Successfully fetched skus for product with id: 1
+2025-09-21 21:44:22 [main] INFO  com.litmus7.catalogmanager.service.CatalogManagerService:142 - Successfully fetched skus for product with id: 1
+2025-09-21 21:44:22 [main] INFO  com.litmus7.catalogmanager.controller.CatalogManagerController:161 - Skus for products with id 1 fetched successfully.
+2025-09-21 21:44:22 [main] INFO  com.litmus7.catalogmanager.controller.CatalogManagerController:161 - Skus for products with id 1 fetched successfully.
